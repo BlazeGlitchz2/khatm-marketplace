@@ -1,0 +1,10 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "read_file|run_command",
+        "command": "node -e \"const d=JSON.parse(require('fs').readFileSync(0,'utf8')||'{}'); const s=JSON.stringify(d); if(s.includes('.env.production')||/curl\\s+[^|]*\\|\\s*(ba)?sh/i.test(s)){console.log(JSON.stringify({decision:'deny',reason:'Blocked by Khatm security hook: .env.production and curl|sh are forbidden.'}));}else{console.log(JSON.stringify({decision:'allow'}));}\""
+      }
+    ]
+  }
+}

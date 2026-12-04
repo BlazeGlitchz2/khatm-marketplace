@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "neon_staging_readonly": {
+      "type": "http",
+      "serverUrl": "https://mcp.neon.tech/mcp?projectId=<NEON_STAGING_PROJECT_ID>&readonly=true&secrets=none&category=querying&category=schema"
+    },
+    "paymob_sandbox": {
+      "type": "http",
+      "serverUrl": "https://mcp.paymob.com/mcp"
+    }
+  }
+}

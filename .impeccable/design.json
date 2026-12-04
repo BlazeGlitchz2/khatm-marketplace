@@ -1,0 +1,51 @@
+{
+  "$schema": "https://impeccable.style/schema/design.v1.json",
+  "brand": "Khatm",
+  "brandAr": "خَتم",
+  "version": "2.0",
+  "dial": {
+    "energy": 2,
+    "rhythm": 3,
+    "motion": 2
+  },
+  "colors": {
+    "background": "#FBF8F3",
+    "surface": "#FFFFFF",
+    "surfaceSand": "#F3ECE1",
+    "surfaceMuted": "#EBE2D4",
+    "ink": "#181614",
+    "inkMuted": "#544D45",
+    "border": "#E2D7C7",
+    "borderControl": "#8A8276",
+    "accentPrimary": "#C2562D",
+    "accentPrimaryHover": "#A34320",
+    "accentTrust": "#1A3C4A",
+    "accentTeal": "#156D79",
+    "accentBrass": "#C7902E",
+    "accentCrimson": "#B33A2E",
+    "statusPositive": "#2E5A3C",
+    "statusNegative": "#A62626"
+  },
+  "typography": {
+    "displayAr": "El Messiri",
+    "uiAr": "IBM Plex Sans Arabic",
+    "displayLatin": "IBM Plex Serif",
+    "uiLatin": "IBM Plex Sans",
+    "banned": ["Inter", "Geist", "Space Grotesk", "Roboto"]
+  },
+  "radii": {
+    "pill": "9999px",
+    "card": "20px",
+    "media": "16px",
+    "hero": "24px"
+  },
+  "bans": [
+    "em-dash",
+    "hover-scale",
+    "transition-all",
+    "duplicate-wishlist-heart",
+    "fake-star-ratings",
+    "emoji-icons",
+    "purple-gradient"
+  ]
+}
